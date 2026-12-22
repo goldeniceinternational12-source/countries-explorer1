@@ -1,0 +1,18 @@
+#root {
+  min-height: 100vh;
+}
+
+.app-container {
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark-theme {
+  color: #f9fafb;
+  background-color: #111827;
+}
+
+.light-theme {
+  color: #111827;
+  background-color: #fafafa;
+}
